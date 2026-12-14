@@ -1,0 +1,12 @@
+# Local runtime data and credentials
+.env
+.env.*
+*.pem
+*.key
+*.log
+state.json
+config.json
+secrets.json
+backups/
+*.bak
+*.tar.gz
